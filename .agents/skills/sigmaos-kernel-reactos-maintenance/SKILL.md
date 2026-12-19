@@ -1,6 +1,6 @@
 ---
 name: sigmaos-kernel-reactos-maintenance
-description: Maintain SigmaOS-kernel-reactos (system): ReactOS NT-compatible kernel architecture integration for SigmaOS
+description: "Maintain SigmaOS-kernel-reactos (system): ReactOS NT-compatible kernel architecture integration for SigmaOS"
 ---
 
 # SigmaOS-kernel-reactos Maintenance & Parity Skill
